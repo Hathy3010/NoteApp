@@ -1,0 +1,121 @@
+.trash-container {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: sans-serif;
+  color: black;
+}
+
+.trash-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.back-btn {
+  border: none;
+  background: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.menu-icon {
+  font-size: 22px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.trash-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Card */
+.trash-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Note text */
+.trash-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.trash-title-text {
+  font-weight: bold;
+  font-size: 16px;
+  color: black;
+}
+
+.trash-date {
+  color: #777;
+  font-size: 13px;
+}
+
+/* actions */
+.trash-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.restore-btn,
+.delete-permanent-btn {
+  display: flex;
+  align-items: center;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 6px;
+  color: #6a6a6a;
+  font-size: 14px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.restore-btn span.material-icons,
+.delete-permanent-btn span.material-icons {
+  font-size: 20px;
+}
+
+.restore-btn:hover,
+.delete-permanent-btn:hover {
+  background: #e6e6e6;
+}
+
+
+/* Footer text */
+.trash-note {
+  text-align: center;
+  color: #777;
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+/* Empty button */
+.empty-trash-btn {
+  width: 100%;
+  background: #2979ff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.empty-trash-btn:hover {
+  background: #1f5fdb;
+}
